@@ -33,17 +33,18 @@ Aipo開発の基礎知識を身に付けるトレーニングコース
 
 最終的に以下の様なフォルダ構成になるように構築を行っていきます。
 
-C:\home\{Githubアカウント名}\workspace
+> C:\home\{Githubアカウント名}\workspace
 
-C:\home\{Githubアカウント名}\GitHub
+> C:\home\{Githubアカウント名}\GitHub
 
-C:\home\{Githubアカウント名}\apache-tomcat-6.x.xx
+> C:\home\{Githubアカウント名}\apache-tomcat-6.x.xx
 
 1. [[Eclipseの準備]]
 1. [[Tomcatの準備]]
 1. [[PostgreSQLの準備]]
 1. [[Aipoのビルド]]
 1. [[ブラウザでの確認]]
+
 目次
 ------
 
