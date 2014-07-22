@@ -2,7 +2,7 @@
 
 Eclipseを起動して上部メニュー「ファイル」→「ワークスペースの切り替え」→「その他」を選択します。
 
-ワークスペースのフォルダで「C:\home\{Githubアカウント名}\workspace」と入力します。
+ワークスペースのフォルダで「C:\home\\{Githubアカウント名}\workspace」と入力します。
 
 ### Github上のソースコードのチェックアウト
 
@@ -12,7 +12,7 @@ Eclipseを起動して上部メニュー「ファイル」→「ワークスペ�
 
 デフォルト・リポジトリ・フォルダを以下に変更します。
 
-C:\home\{Githubアカウント名}\GitHub
+C:\home\\{Githubアカウント名}\GitHub
 
 Gitリポジトリから（表示されていなかったら「ウィンドウ」→「ビューの表示」→「その他」のGitからGitリポジトリを選択してOK）
 
@@ -24,7 +24,7 @@ https://github.com/{Githubアカウント名}/test-portlet.git
 
 エクスプローラーで
 
-C:\home\{Githubアカウント名}\GitHub\test-portlet
+C:\home\\{Githubアカウント名}\GitHub\test-portlet
 
 にファイルが複製されることを確認します。
 
@@ -51,10 +51,10 @@ Eclipseの「ウィンドウ」→「設定」から下記設定値にします�
 
 データベースの接続設定を変更してください。
 
-C:\home\{Githubアカウント名}\GitHub\test-portlet\oms\src\main\webapp\WEB-INF\datasource\dbcp-org001.properties
+C:\home\\{Githubアカウント名}\GitHub\test-portlet\oms\src\main\webapp\WEB-INF\datasource\dbcp-org001.properties
 
 localhost:5432/org001
 
 ↓
 
-localhost:5432/Githubのアカウント名
+localhost:5432/{Githubアカウント名}
