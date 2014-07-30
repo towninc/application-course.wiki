@@ -45,6 +45,19 @@ Aipo開発の基礎知識を身に付けるトレーニングコース
 1. [[Aipoのビルド]]
 1. [[ブラウザでの確認]]
 
+
+Aipoの構造
+------
+
+AipoにおけるMVCはそれぞれ以下のようになっています。
+
+* Model：XXXResultData.java(Modelの操作にはXXXSelectData.javaを使用)
+* View：Velocity（xxx.vm等）
+* Controller：XXXAction.java、XXXScreen.java
+
+AipoはJetspeedというフレームワークをベースにしています。
+また、ORMにCayenneを使っています。
+
 目次
 ------
 
