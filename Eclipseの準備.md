@@ -53,7 +53,7 @@ Eclipseの「ウィンドウ」→「設定」から下記設定値にします�
 
 C:\home\\{Githubアカウント名}\GitHub\test-portlet\oms\src\main\webapp\WEB-INF\datasource\dbcp-org001.properties
 
-localhost:5432/org001
+localhost:5432/aipo_test
 
 ↓
 
