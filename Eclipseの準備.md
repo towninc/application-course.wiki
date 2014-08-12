@@ -58,3 +58,12 @@ localhost:5432/aipo_test
 ↓
 
 localhost:5432/{Githubアカウント名}
+
+
+### M2_REPO 変数の追加
+
+コマンドプロンプトから以下を実行します。
+
+
+
+    mvn eclipse:add-maven-repo -Declipse.workspace=C:\home\\{Githubアカウント名}\workspace
