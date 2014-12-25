@@ -4,6 +4,12 @@
 
     /Applications/Eclipse.app/Contents/MacOS/eclipse  -data ~/Documents/aipo/intern/
 
+Aipoの基礎編と実践編では使用するワークスペースが異なります。
+
+基礎編：~/Documents/aipo/intern/
+
+実践編：~/Documents/aipo/workspace/
+
 ### Aipoのビルド
 
 Eclipseでプロジェクトを右クリック「外部で開く」→「コマンド・プロンプト」からコマンドプロンプトを開いてコンパイルコマンド
