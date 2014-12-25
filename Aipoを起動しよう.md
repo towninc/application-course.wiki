@@ -4,7 +4,7 @@
 
     /Applications/Eclipse.app/Contents/MacOS/eclipse  -data ~/Documents/aipo/intern/
 
-Aipoの基礎編と実践編では使用するワークスペースが異なります。
+Aipoの基礎編と実践編では使用するワークスペースが異なります。必要に応じて切り替えてみましょう。
 
 基礎編：~/Documents/aipo/intern/
 
