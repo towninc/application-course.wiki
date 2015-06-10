@@ -12,7 +12,7 @@ Aipoの基礎編と実践編では使用するワークスペースが異なり�
 
 ### Aipoのビルド
 
-Eclipseでプロジェクトを右クリック「外部で開く」→「コマンド・プロンプト」からコマンドプロンプトを開いてコンパイルコマンド
+Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHell Here」からTerminalを開いてコンパイルコマンド
 
     mvn install
 
