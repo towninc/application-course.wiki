@@ -57,3 +57,7 @@ http://doc.aipo.com/create_app/
 **テストアプリの成果物**
 
 https://github.com/aipocom/test-portlet
+
+**Aipoの開発ノウハウ**
+
+http://hack.aipo.com/?s=aipo
