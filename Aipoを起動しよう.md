@@ -10,6 +10,13 @@ Aipoの基礎編と実践編では使用するワークスペースが異なり�
 
 実践編：~/Documents/aipo/workspace/
 
+
+## リポジトリのプル
+
+次にEclipseでブランチをmasterに切り替えてPullします。
+
+Eclipseの「チーム」→「ブランチ」→「master」に切り替えてからEclipseの「チーム」→「Pull」を選択します。
+
 ### Aipoのビルド
 
 Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHell Here」からTerminalを開いてコンパイルコマンド
