@@ -1,6 +1,6 @@
 ### Eclipseの起動
 
-コマンドプロンプトで以下を入力してEclipseを起動しよう
+Terminalで以下を入力してEclipseを起動しよう
 
     /Applications/Eclipse.app/Contents/MacOS/eclipse  -data ~/Documents/aipo/intern/
 
@@ -15,7 +15,7 @@ Aipoの基礎編と実践編では使用するワークスペースが異なり�
 
 次にEclipseでブランチをmasterに切り替えてPullします。
 
-Eclipseの「チーム」→「ブランチ」→「master」に切り替えてからEclipseの「チーム」→「Pull」を選択します。
+Eclipseのプロジェクトを右クリック「チーム」→「ブランチ」→「master」に切り替えてからEclipseの「チーム」→「Pull」を選択します。
 
 ### Aipoのビルド
 
