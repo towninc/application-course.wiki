@@ -31,7 +31,7 @@ Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHe
 
 ### Dockerの起動
 
-Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHell Here」からTerminalを開いてコンパイルコマンド
+Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHell Here」からTerminalを開いて起動コマンド
 
     docker-compose up -d
 
