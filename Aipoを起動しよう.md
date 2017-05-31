@@ -29,11 +29,13 @@ Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHe
 
 ワークスペース上でプロジェクトを右クリック→「リフレッシュ」をクリックしてください。
 
-### Tomcatの起動
+### Dockerの起動
 
-ワークスペース上でプロジェクトを右クリック→「Tomcatプロジェクト」→「コンテキスト定義を更新」をクリックしてください。
+Eclipseでプロジェクトを右クリック「StartExploler」→「Start SHell Here」からTerminalを開いてコンパイルコマンド
 
-EclipseのTomcatプラグインの起動ボタンをクリックしてください。
+    docker-compose up -d
+
+を入力してください。
 
 
 ### ブラウザでの確認
