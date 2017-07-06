@@ -53,4 +53,9 @@ https://github.com/aipocom/test-portlet
 
 **Aipoの開発ノウハウ**
 
-http://hack.aipo.com/?s=aipo
+http://hacknote.jp/?s=aipo
+
+
+***まとめエントリー***
+
+http://hacknote.jp/archives/21952/
