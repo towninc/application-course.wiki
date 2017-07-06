@@ -56,6 +56,6 @@ https://github.com/aipocom/test-portlet
 http://hacknote.jp/?s=aipo
 
 
-***まとめエントリー***
+**まとめエントリー**
 
 http://hacknote.jp/archives/21952/
