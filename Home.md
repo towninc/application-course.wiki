@@ -40,19 +40,6 @@
 ------
 
 
-**開発環境構築手順**
-
-http://doc.aipo.com/startguide/
-
-**テストアプリの作成手順**
-
-http://doc.aipo.com/create_app/
-
-**テストアプリの成果物**
-
-https://github.com/aipocom/test-portlet
-
-
 **開発ノウハウ**
 
 http://hacknote.jp/
