@@ -42,9 +42,10 @@
 
 **開発ノウハウ**
 
-http://hacknote.jp/
+https://towninc.qiita.com/ 
 
+http://hacknote.jp/
 
 **まとめエントリー**
 
-http://hacknote.jp/archives/21952/
+https://towninc.qiita.com/neeton_iwasaki/items/57b1e637a3fbc6354c21
