@@ -45,7 +45,3 @@
 https://towninc.qiita.com/ 
 
 http://hacknote.jp/
-
-**まとめエントリー**
-
-https://towninc.qiita.com/neeton_iwasaki/items/57b1e637a3fbc6354c21
